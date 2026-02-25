@@ -1,0 +1,24 @@
+{
+  "agent_name": "Content Writer Agent",
+  "agent_id": "699f192eccc88fdc86a9f09d",
+  "description": "Generates marketing content including blog posts, social media copy, email campaigns, and ad copy based on user-provided briefs including tone, audience, and format preferences",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "title": "string",
+    "content_type": "string",
+    "body": "string",
+    "meta_info": "string",
+    "word_count": "number",
+    "summary": "string"
+  },
+  "example_response": {
+    "title": "Title of the generated content",
+    "content_type": "Type of content generated (Blog Post, Social Post, Ad Copy, Email, Landing Page Copy)",
+    "body": "The main generated content body",
+    "meta_info": "Additional meta information like hashtags, subject lines, CTA variations",
+    "word_count": 0,
+    "summary": "Brief summary of the content"
+  }
+}

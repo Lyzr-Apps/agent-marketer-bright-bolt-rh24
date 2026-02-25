@@ -1,0 +1,31 @@
+{
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "title": {
+      "type": "string",
+      "description": "Title of the generated content"
+    },
+    "content_type": {
+      "type": "string",
+      "description": "Type of content generated (Blog Post, Social Post, Ad Copy, Email, Landing Page Copy)"
+    },
+    "body": {
+      "type": "string",
+      "description": "The main generated content body"
+    },
+    "meta_info": {
+      "type": "string",
+      "description": "Additional meta information like hashtags, subject lines, CTA variations"
+    },
+    "word_count": {
+      "type": "number",
+      "description": "Approximate word count of generated content"
+    },
+    "summary": {
+      "type": "string",
+      "description": "Brief summary of the content"
+    }
+  }
+}

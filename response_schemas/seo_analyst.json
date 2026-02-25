@@ -1,0 +1,35 @@
+{
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "analysis_mode": {
+      "type": "string",
+      "description": "Mode used: Keyword Research or Content Audit"
+    },
+    "overall_score": {
+      "type": "number",
+      "description": "Overall SEO score from 0-100"
+    },
+    "keywords": {
+      "type": "string",
+      "description": "Comma-separated list of recommended keywords with difficulty ratings"
+    },
+    "recommendations": {
+      "type": "string",
+      "description": "Detailed prioritized SEO recommendations"
+    },
+    "meta_tags": {
+      "type": "string",
+      "description": "Recommended meta title and meta description"
+    },
+    "competitor_insights": {
+      "type": "string",
+      "description": "Summary of competitor analysis and insights"
+    },
+    "action_items": {
+      "type": "string",
+      "description": "Specific actionable checklist items for SEO improvement"
+    }
+  }
+}

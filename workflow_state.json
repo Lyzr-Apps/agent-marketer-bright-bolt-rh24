@@ -1,0 +1,17 @@
+{
+  "agents": {
+    "content_writer": {
+      "agent_id": "699f192eccc88fdc86a9f09d",
+      "name": "Content Writer Agent"
+    },
+    "seo_analyst": {
+      "agent_id": "699f192ed5b1b4a2410259be",
+      "name": "SEO Analyst Agent"
+    },
+    "graphic_designer": {
+      "agent_id": "699f192f4e9a6132486b7481",
+      "name": "Graphic Designer Agent",
+      "has_image_output": true
+    }
+  }
+}

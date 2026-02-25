@@ -1,0 +1,26 @@
+{
+  "agent_name": "SEO Analyst Agent",
+  "agent_id": "699f192ed5b1b4a2410259be",
+  "description": "Performs keyword research, analyzes search competition, evaluates content for SEO optimization, and provides actionable recommendations including meta tags, headings, and keyword placement",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "analysis_mode": "string",
+    "overall_score": "number",
+    "keywords": "string",
+    "recommendations": "string",
+    "meta_tags": "string",
+    "competitor_insights": "string",
+    "action_items": "string"
+  },
+  "example_response": {
+    "analysis_mode": "Mode used: Keyword Research or Content Audit",
+    "overall_score": 0,
+    "keywords": "Comma-separated list of recommended keywords with difficulty ratings",
+    "recommendations": "Detailed prioritized SEO recommendations",
+    "meta_tags": "Recommended meta title and meta description",
+    "competitor_insights": "Summary of competitor analysis and insights",
+    "action_items": "Specific actionable checklist items for SEO improvement"
+  }
+}

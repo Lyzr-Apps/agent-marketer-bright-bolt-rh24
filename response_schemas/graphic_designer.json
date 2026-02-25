@@ -1,0 +1,27 @@
+{
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": true,
+  "schema": {
+    "image_description": {
+      "type": "string",
+      "description": "Description of the generated image"
+    },
+    "style_applied": {
+      "type": "string",
+      "description": "The style applied to the image"
+    },
+    "dimensions": {
+      "type": "string",
+      "description": "The dimensions/format of the image"
+    },
+    "design_notes": {
+      "type": "string",
+      "description": "Notes about design choices made"
+    },
+    "usage_suggestions": {
+      "type": "string",
+      "description": "Suggestions for where and how to use this graphic"
+    }
+  }
+}
